@@ -1,0 +1,16 @@
+تم تصدير مشروع **Xenon Translate** بالكامل في ملف مضغوط واحد وجرى فحص سلامته:
+
+- **الملف:** [XenonTranslate.zip](file:///home/antigravity/XenonTranslate.zip)
+- **الحجم:** `4.7 MB` (84 عنصراً)
+- **التحقق من السلامة:** `zip -T` → `OK`
+- **بصمة SHA-256:** `a32e71cb71a5e1c80e6b54482800a134d5d951545dd017724ad245d52ed14042`
+
+### محتويات الأرشيف
+- الكود المصدري الكامل لوحدتَي `:core` و`:app` (بما فيها ملفات الموارد والـ XML)
+- جميع اختبارات `:core/src/test`
+- إعدادات Gradle و[`servers.example.json`](file:///home/antigravity/MangaArTranslator/config/servers.example.json) و[`README.md`](file:///home/antigravity/MangaArTranslator/README.md)
+- نسخة التثبيت المبنية: `MangaArTranslator/app/build/outputs/apk/debug/app-debug.apk`
+
+> **ما تم استبعاده لتقليل الحجم وتوافق النقل:** مجلد `.gradle/`، وملف `local.properties` الخاص بمسار SDK في هذه البيئة، وملفات البناء الوسيطة داخل `core/build/` و`app/build/` (باستثناء `app-debug.apk`).
+
+عند فتح المشروع على جهاز آخر، أنشئ ملف `local.properties` بمسار Android SDK الخاص بك (أو افتح المجلد مباشرةً في Android Studio ليولّده تلقائياً).
